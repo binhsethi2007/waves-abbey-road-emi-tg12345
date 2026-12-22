@@ -62,3 +62,4 @@ Adopt one habit: match input level by ear before touching any EQ. The TG12412 cu
 Waves Abbey Road Emi Tg12345 is a trademark of Waves Audio Ltd. and is used here for identification. Abbey Road Studios and EMI names belong to their respective owners. This page is an independent interview, not affiliated with the vendor.
 
 <!-- m:214b28fa6d -->
+
